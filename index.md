@@ -2,9 +2,9 @@
 
 ## Contact Information
 
-- LinkedIn: [Link to LinkedIn](www.linkedin.com/in/angel-trapala-camarena)
+- LinkedIn: [Link to LinkedIn](https://linkedin.com/in/angel-trapala-camarena)
 - Handshake: [Link to Handshake](https://app.joinhandshake.com/profiles/6nmmg5)
-- Gmail: [Link to Gmail](angeldtrapala@gmail.com)
+- Gmail: [angeldtrapala@gmail.com](mailto:angeldtrapala@gmail.com)
 
 ## Bio:
 
