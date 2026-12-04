@@ -2,9 +2,9 @@
 
 ## Contact Information
 
-- LinkedIn: www.linkedin.com/in/angel-trapala-camarena
-- Handshake: https://app.joinhandshake.com/profiles/6nmmg5
-- Gmail: angeldtrapala@gmail.com
+- LinkedIn: [Link to LinkedIn](www.linkedin.com/in/angel-trapala-camarena)
+- Handshake: [Link to Handshake](https://app.joinhandshake.com/profiles/6nmmg5)
+- Gmail: [Link to Gmail](angeldtrapala@gmail.com)
 
 ## Bio:
 
@@ -30,7 +30,7 @@ Learning in this course (exploring careers of Data Science), I got to learn a lo
 
 - Recent project I’ve done is the Social Ecological Model of families with low socioeconomic status and how it correlates to higher risks of chronic diseases (a research project taken in Social Determinants of Health)
   - An overview of one of the poorest states in the United States and analyzed the density of fast food restaurants around the state, as well as the density of markets for fresh produce
-  - The project also includes solutions to how we can address these disparities, such as implementing more local markets for families (in order for them to be able to purchase fresh ingredients that aren’t too expensive and convenient for their health)
+  - The project also includes solutions to how we can address these disparities, such as implementing more local markets for families (in order for them to be able to purchase fresh ingredients that aren’t too expensive and is much beneficial for their health)
 
 - At the moment there aren’t any more projects, which I prioritize in doing more research and portfolios in the future 
 
@@ -57,4 +57,4 @@ LONG-TERM:
 
 ## Resume:
 
-https://drive.google.com/file/d/1W1G66xsUOHV9AAiHH-VWH6xerjq5uO9U/view?usp=sharing
+[Link to Resume](https://drive.google.com/file/d/1W1G66xsUOHV9AAiHH-VWH6xerjq5uO9U/view?usp=sharing)
