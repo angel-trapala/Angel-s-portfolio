@@ -47,8 +47,8 @@ SHORT-TERM:
 MID-TERM:
 
 - Gain more experience on the use of technology and programming languages
-To be more specific, I want to gain more knowledge on the use of Microsoft, especially Excel, and also gain a deeper understanding of coding, such as - R/RStudio, Python, and other programming languages that would be considered important to Data Scientists
-Begin building new projects/portfolios that would help stand out when applying for jobs
+To be more specific, I want to gain more knowledge on the use of Microsoft, especially Excel, and also gain a deeper understanding of coding, such as R/RStudio, Python, and other programming languages that would be considered important to Data Scientists
+- Begin building new projects/portfolios that would help stand out when applying for jobs
 
 LONG-TERM:
 
